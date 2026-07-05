@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: farmer-services
+    env: node
+    rootDir: login
+    buildCommand: npm install || true
+    startCommand: node server.js
+    envVars:
+      - key: PORT
+        value: "10000"
